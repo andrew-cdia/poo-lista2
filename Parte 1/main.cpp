@@ -1,4 +1,4 @@
-#include <Carro.hpp>
+#include "Carro.hpp"
 #include <iostream>
 #include <string>
 using namespace std;
@@ -11,7 +11,7 @@ int main()
     int comando;
     while (1)
     {
-        cout << "1 - Cadastrar carro na posicao " << c + 1 << "/10." << "\n";
+        cout << "1 - Cadastrar carro na posicao " << "\n";
         cout << "2 - Exibir carro pelo indice." << "\n";
         cout << "3 - Exibir todos os carros" << "\n";
         cout << "4 - Limpar dados de um carro" << "\n";

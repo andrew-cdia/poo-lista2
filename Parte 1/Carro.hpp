@@ -5,13 +5,13 @@ using namespace std;
 class Carro
 {
     private:
-        string Marca;
-        string Modelo;
-        int AnoFabricacao;
-        int AnoModelo;
-        double Valor;
-        int KmRodado;
-        string Combustivel;
+        string Marca = "";
+        string Modelo = "";
+        int AnoFabricacao = 0;
+        int AnoModelo = 0;
+        double Valor = 0;
+        int KmRodado = 0;
+        string Combustivel = "";
     
     private:
         string GetMarca()
